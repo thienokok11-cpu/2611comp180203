@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hop {
+    border: 1px solid black;
+    width: 300px;
+    padding: 15px;
+    margin: 50px auto;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+input {
+    width: 180px;
+}
+
+#ket_qua {
+    font-size: 20px;
+}
