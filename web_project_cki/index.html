@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Khám phá khách sạn, homestay và resort tại Việt Nam cùng Mộc Stay."
+    />
+    <title>Mộc Stay | Khách sạn &amp; Homestay</title>
+    <link rel="icon" href="images/leaf.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/stays.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="home">
+    <header id="site-header"></header>
+    <main>
+      <section class="hero" aria-label="Khám phá Việt Nam">
+        <div class="hero-picture" id="hero-picture" aria-hidden="true">
+          <video
+            class="scenic-photo is-shown"
+            id="scenic-film"
+            muted
+            loop
+            playsinline
+            preload="none"
+            poster="images/sa-pa-poster.jpg"
+          >
+            <source src="videos/sa-pa.mp4" type="video/mp4" />
+          </video>
+          <img
+            class="scenic-photo"
+            src="images/hillside.jpg"
+            alt=""
+            fetchpriority="low"
+          />
+          <img
+            class="scenic-photo"
+            src="images/beach-resort.jpg"
+            alt=""
+            fetchpriority="low"
+          />
+        </div>
+        <div class="hero-shade"></div>
+        <div class="wrap hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">
+              <span></span> KHÁCH SẠN &amp; HOMESTAY
+            </p>
+            <h1>Đi thật xa,<br /><em>nghỉ thật yên.</em></h1>
+            <p class="hero-description">
+              Tìm một chốn dừng chân giữa thiên nhiên Việt Nam.
+            </p>
+            <a class="hero-cta" href="#featured"
+              ><span data-icon="compass"></span> Khám phá chỗ ở</a
+            >
+          </div>
+          <div class="hero-caption">
+            <div class="photo-place" aria-live="polite">
+              <span data-icon="pin"></span
+              ><span id="photo-place">Sa Pa, Lào Cai</span>
+            </div>
+            <div
+              class="photo-controls"
+              role="group"
+              aria-label="Chọn ảnh điểm đến"
+            >
+              <button
+                class="photo-dot selected"
+                type="button"
+                aria-label="Xem ảnh Sa Pa"
+                aria-pressed="true"
+              ></button>
+              <button
+                class="photo-dot"
+                type="button"
+                aria-label="Xem ảnh Đà Lạt"
+                aria-pressed="false"
+              ></button>
+              <button
+                class="photo-dot"
+                type="button"
+                aria-label="Xem ảnh Phú Quốc"
+                aria-pressed="false"
+              ></button>
+              <button
+                class="photo-motion"
+                type="button"
+                aria-label="Tạm dừng chuyển động phong cảnh"
+                title="Tạm dừng chuyển động phong cảnh"
+              >
+                <span data-icon="pause"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap search-wrap">
+        <form
+          class="stay-search"
+          action="products.html"
+          method="get"
+          id="home-search"
+          aria-label="Tìm chỗ ở"
+        >
+          <label class="search-field destination-field">
+            <span class="field-icon" data-icon="pin"></span>
+            <span class="field-body"
+              ><span class="field-title">Điểm đến</span>
+              <select name="destination" aria-label="Điểm đến">
+                <option value="">Bạn muốn đi đâu?</option>
+                <option>Đà Lạt</option>
+                <option>Hội An</option>
+                <option>Phú Quốc</option>
+                <option>Sa Pa</option>
+                <option>Ninh Bình</option>
+                <option>Đà Nẵng</option>
+              </select>
+            </span>
+          </label>
+          <label class="search-field date-field">
+            <span class="field-icon" data-icon="calendar"></span>
+            <span class="field-body"
+              ><span class="field-title">Nhận phòng</span>
+              <span class="date-value">Chọn ngày</span>
+              <input name="checkin" type="date" aria-label="Ngày nhận phòng" />
+            </span>
+          </label>
+          <label class="search-field date-field">
+            <span class="field-icon" data-icon="calendar"></span>
+            <span class="field-body"
+              ><span class="field-title">Trả phòng</span>
+              <span class="date-value">Chọn ngày</span>
+              <input name="checkout" type="date" aria-label="Ngày trả phòng" />
+            </span>
+          </label>
+          <label class="search-field guest-field">
+            <span class="field-icon" data-icon="users"></span>
+            <span class="field-body"
+              ><span class="field-title">Số khách</span>
+              <select name="guests" aria-label="Số khách">
+                <option value="1">1 khách</option>
+                <option value="2" selected>2 khách</option>
+                <option value="3">3 khách</option>
+                <option value="4">4 khách</option>
+                <option value="5">5 khách</option>
+                <option value="6">6 khách</option>
+              </select>
+            </span>
+          </label>
+          <button class="moc-button search-button" type="submit">
+            <span data-icon="search"></span> Tìm kiếm
+          </button>
+        </form>
+      </div>
+      <section
+        class="wrap featured"
+        id="featured"
+        aria-labelledby="featured-title"
+      >
+        <p class="eyebrow"><span></span> GỢI Ý TỪ MỘC</p>
+        <div class="section-title-row">
+          <h2 id="featured-title">Chốn dừng chân nổi bật</h2>
+          <a class="view-all" href="products.html"
+            >Xem tất cả <span data-icon="grid"></span
+          ></a>
+        </div>
+        <div class="filter-row" role="group" aria-label="Loại chỗ ở">
+          <button
+            type="button"
+            class="filter-pill active"
+            data-category="Tất cả"
+            aria-pressed="true"
+          >
+            <span data-icon="grid"></span>Tất cả
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-category="Homestay"
+            aria-pressed="false"
+          >
+            <span data-icon="house"></span>Homestay
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-category="Khách sạn"
+            aria-pressed="false"
+          >
+            <span data-icon="hotel"></span>Khách sạn
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-category="Resort"
+            aria-pressed="false"
+          >
+            <span data-icon="palm"></span>Resort
+          </button>
+        </div>
+        <div id="stay-grid"></div>
+      </section>
+    </main>
+    <footer id="site-footer">
+      <div class="wrap">
+        <div class="footer-main">
+          <div>
+            <a class="brand footer-brand" href="index.html">
+              <img src="images/leaf.svg" alt="" /><span class="brand-name"
+                >Mộc Stay</span
+              >
+            </a>
+            <p class="footer-founder">Người sáng lập <span>:TEAM 5</span></p>
+          </div>
+          <address class="footer-contact">
+            <div>
+              <span>Email</span><a data-contact="email">example@gmail.com</a>
+            </div>
+            <div>
+              <span>Điện thoại</span><a data-contact="phone">0123456789</a>
+            </div>
+          </address>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 Mộc Stay</small>
+          <nav class="footer-links" aria-label="Liên kết cuối trang">
+            <a href="about.html">Giới thiệu</a>
+            <a href="contact.html#gop-y">Góp ý</a>
+            <a href="products.html?bookings=1">Phòng đã đặt</a>
+          </nav>
+          <p>Nguồn hỗ trợ : ChatGPT, Claude</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/stays.js"></script>
+  </body>
+</html>

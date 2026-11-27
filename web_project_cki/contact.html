@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164d3e">
+  <link rel="icon" href="images/leaf.svg" type="image/svg+xml">
+  <title>Liên hệ và góp ý | Mộc Stay</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+  <main class="inner-page">
+    <div class="inner-wrap contact-layout">
+      <div class="contact-copy">
+        <p class="inner-eyebrow">Liên hệ</p>
+        <h1 class="inner-title">Gửi lời đến<br>Mộc Stay</h1>
+        <p class="about-lead">Bạn có câu hỏi về chỗ ở hay muốn góp ý cho website? Hãy để lại lời nhắn tại đây.</p>
+        <img class="contact-photo" src="images/homestay.jpg" alt="Một góc nghỉ dưỡng gần gũi với thiên nhiên">
+      </div>
+      <section class="inner-card" aria-labelledby="contact-heading">
+        <h2 class="form-title" id="contact-heading">Lời nhắn của bạn</h2>
+        <form class="moc-form" id="contact-form">
+          <div class="form-pair">
+            <div><label for="contact-name">Tên của bạn</label>
+              <input class="form-control" type="text" id="contact-name" maxlength="60" autocomplete="nickname" required></div>
+            <div><label for="contact-email">Email</label>
+              <input class="form-control" type="email" id="contact-email" maxlength="120" autocomplete="email" required></div>
+          </div>
+          <div><label for="contact-subject">Chủ đề</label>
+            <select class="form-select" id="contact-subject" required>
+              <option value="lien-he">Hỏi về chỗ ở và đặt phòng</option>
+              <option value="gop-y">Góp ý cho website</option>
+            </select></div>
+          <div><label for="contact-content">Nội dung</label>
+            <textarea class="form-control" id="contact-content" rows="5" maxlength="1500" required></textarea></div>
+          <p class="inner-note">Biểu mẫu của đồ án lưu lời nhắn trên trình duyệt này. Bạn có thể dùng tên và email mẫu để thử.</p>
+          <button class="inner-button" type="submit">Gửi lời nhắn</button>
+          <p id="contact-status" class="form-message" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164d3e">
+  <link rel="icon" href="images/leaf.svg" type="image/svg+xml">
+  <title>Tài khoản | Mộc Stay</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="account">
+  <header id="site-header"></header>
+  <main class="inner-page">
+    <div class="inner-wrap account-layout">
+      <div class="account-photo">
+        <img src="images/hero-sapa.jpg" alt="Ruộng bậc thang uốn quanh thung lũng miền núi phía Bắc">
+        <span>Sa Pa, Việt Nam</span>
+      </div>
+
+      <section class="inner-card account-card" aria-labelledby="account-title">
+        <p class="inner-eyebrow">Tài khoản Mộc Stay</p>
+        <h1 id="account-title" class="inner-title">Đăng nhập</h1>
+        <p id="account-intro" class="inner-intro">Chào bạn trở lại với Mộc Stay.</p>
+
+        <div id="guest-options" class="account-tabs" aria-label="Chọn chức năng tài khoản">
+          <a href="#dang-nhap" id="login-tab" aria-current="page">Đăng nhập</a>
+          <a href="#dang-ky" id="register-tab">Đăng ký</a>
+        </div>
+        <p id="account-message" class="form-message" role="status" hidden></p>
+
+        <form id="login-form" class="moc-form">
+          <div><label for="login-email">Email</label>
+            <input id="login-email" type="email" name="email" class="form-control" autocomplete="username" maxlength="120" required></div>
+          <div><label for="login-password">Mật khẩu</label>
+            <input id="login-password" type="password" name="password" class="form-control" autocomplete="current-password" required></div>
+          <button type="submit" class="inner-button">Đăng nhập</button>
+        </form>
+
+        <form id="register-form" class="moc-form" hidden>
+          <div><label for="register-name">Tên hiển thị</label>
+            <input id="register-name" type="text" name="name" class="form-control" maxlength="60" autocomplete="nickname" required></div>
+          <div><label for="register-email">Email</label>
+            <input id="register-email" type="email" name="email" class="form-control" maxlength="120" autocomplete="username" required></div>
+          <div><label for="register-password">Mật khẩu</label>
+            <input id="register-password" type="password" name="password" class="form-control" minlength="8" maxlength="128" autocomplete="new-password" aria-describedby="password-help" required>
+            <small id="password-help">Dùng ít nhất 8 ký tự.</small></div>
+          <div><label for="register-confirm">Nhập lại mật khẩu</label>
+            <input id="register-confirm" type="password" class="form-control" maxlength="128" autocomplete="new-password" required></div>
+          <button type="submit" class="inner-button">Tạo tài khoản</button>
+        </form>
+
+        <div id="account-details" hidden>
+          <dl class="profile-facts">
+            <div><dt>Tên hiển thị</dt><dd id="profile-name"></dd></div>
+            <div><dt>Email</dt><dd id="profile-email"></dd></div>
+          </dl>
+          <div class="profile-actions">
+            <a href="#doi-mat-khau" class="inner-button">Đổi mật khẩu</a>
+            <button type="button" id="logout-button" class="inner-text-button">Đăng xuất</button>
+          </div>
+        </div>
+
+        <form id="password-form" class="moc-form" hidden>
+          <div><label for="old-password">Mật khẩu hiện tại</label>
+            <input id="old-password" type="password" class="form-control" autocomplete="current-password" required></div>
+          <div><label for="new-password">Mật khẩu mới</label>
+            <input id="new-password" type="password" class="form-control" minlength="8" maxlength="128" autocomplete="new-password" aria-describedby="new-password-help" required>
+            <small id="new-password-help">Dùng ít nhất 8 ký tự.</small></div>
+          <div><label for="confirm-password">Nhập lại mật khẩu mới</label>
+            <input id="confirm-password" type="password" class="form-control" maxlength="128" autocomplete="new-password" required></div>
+          <button type="submit" class="inner-button">Lưu mật khẩu mới</button>
+          <a href="#tai-khoan" class="inner-text-button">Quay lại tài khoản</a>
+        </form>
+        <p class="inner-note">Tài khoản dùng thử được lưu trên trình duyệt này. Bạn có thể dùng email và mật khẩu dành riêng cho đồ án.</p>
+      </section>
+    </div>
+  </main>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+NGUỒN ẢNH
+Ảnh phong cảnh và ảnh minh họa chỗ ở lấy từ Pexels.
+Giấy phép Pexels: https://www.pexels.com/license/
+
+Tệp ảnh | Tác giả | Trang nguồn
+hero-sapa.jpg | Quang Nguyen Vinh | https://www.pexels.com/photo/rice-terrace-at-sunrise-6713508/
+hotel-room.jpg | Quang Nguyen Vinh | https://www.pexels.com/photo/hotel-room-in-a-tropical-resort-14025909/
+homestay.jpg | Ron Lach | https://www.pexels.com/photo/a-wooden-house-with-glass-wall-on-camping-site-9211816/
+beach-resort.jpg | Quang Nguyen Vinh | https://www.pexels.com/photo/poolside-at-hotel-on-tropical-resort-14024957/
+garden-villa.jpg | Quang Nguyen Vinh | https://www.pexels.com/photo/staircase-of-tropical-villa-in-countryside-6129981/
+hillside.jpg | Quang Nguyen Vinh | https://www.pexels.com/photo/brown-wooden-cottage-in-green-countryside-2131772/
+boutique.jpg | mohan Bai | https://www.pexels.com/photo/white-bed-linen-near-brown-wooden-framed-glass-window-8440280/
+
+PHIM PHONG CẢNH TRANG CHỦ
+videos/sa-pa.mp4 và images/sa-pa-poster.jpg
+Cảnh ruộng bậc thang ở Sa Pa do Chảo láo Lở quay. Video đã cắt, đổi kích thước và xử lý chuyển động để lặp mượt. Ảnh đại diện lấy từ khung hình mở đầu của video.
+Nguồn: https://www.pexels.com/video/stunning-rice-terraces-in-sapa-vietnam-34202923/
+Giấy phép: https://www.pexels.com/license/

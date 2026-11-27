@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khám phá chỗ nghỉ | Mộc Stay</title>
+  <meta name="description" content="Tìm khách sạn, homestay và resort theo điểm đến, ngày nghỉ và số khách cùng Mộc Stay.">
+  <link rel="icon" href="images/leaf.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/stays.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="products">
+  <header id="site-header"></header>
+  <main class="listing-main">
+    <div class="listing-wrap">
+      <div class="listing-heading">
+        <div class="listing-heading-row">
+          <h1 id="listing-title">Khám phá chỗ nghỉ</h1>
+          <div class="listing-actions">
+            <a class="listing-action" id="saved-link" href="products.html?saved=1">Yêu thích</a>
+            <button type="button" class="listing-action" id="show-bookings">Đơn đặt phòng</button>
+          </div>
+        </div>
+      </div>
+
+      <form action="products.html" method="get" class="listing-search" id="listing-search">
+        <label for="destination"><span>Điểm đến</span>
+          <select name="destination" id="destination">
+            <option value="">Tất cả điểm đến</option>
+            <option>Đà Lạt</option>
+            <option>Hội An</option>
+            <option>Phú Quốc</option>
+            <option>Sa Pa</option>
+            <option>Ninh Bình</option>
+            <option>Đà Nẵng</option>
+          </select>
+        </label>
+        <label for="checkin"><span>Nhận phòng</span>
+          <input type="date" id="checkin" name="checkin">
+        </label>
+        <label for="checkout"><span>Trả phòng</span>
+          <input type="date" id="checkout" name="checkout">
+        </label>
+        <label for="guests"><span>Số khách</span>
+          <select id="guests" name="guests">
+            <option value="1">1 khách</option>
+            <option value="2">2 khách</option>
+            <option value="3">3 khách</option>
+            <option value="4">4 khách</option>
+            <option value="5">5 khách</option>
+            <option value="6">6 khách</option>
+          </select>
+        </label>
+        <button class="stay-primary" type="submit" id="listing-submit">Tìm chỗ nghỉ</button>
+      </form>
+
+      <div class="listing-filter-row">
+        <div class="listing-chips" role="group" aria-label="Loại chỗ nghỉ">
+          <button type="button" data-category="Tất cả" class="active" aria-pressed="true">Tất cả</button>
+          <button type="button" data-category="Homestay" aria-pressed="false">Homestay</button>
+          <button type="button" data-category="Khách sạn" aria-pressed="false">Khách sạn</button>
+          <button type="button" data-category="Resort" aria-pressed="false">Resort</button>
+        </div>
+        <p id="listing-count" aria-live="polite"></p>
+      </div>
+      <div id="stay-grid"></div>
+    </div>
+  </main>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/stays.js"></script>
+</body>
+</html>

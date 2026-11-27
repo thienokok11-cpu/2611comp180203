@@ -1,0 +1,264 @@
+/* Trang tài khoản, liên hệ và giới thiệu dùng chung kiểu biểu mẫu. */
+.inner-page {
+  color: #233d33;
+  background: #fafaf7;
+  padding: clamp(2.5rem, 6vw, 5.5rem) 0;
+}
+.inner-wrap {
+  width: min(90%, 1120px);
+  margin-inline: auto;
+}
+.inner-eyebrow {
+  margin: 0 0 .9rem;
+  color: #496b56;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.inner-title, .form-title {
+  color: #1c382c;
+  font-family: Lora, Georgia, serif;
+  line-height: 1.15;
+  font-weight: 500;
+}
+.inner-title {
+  margin: 0 0 1.15rem;
+  font-size: clamp(2.4rem, 4.4vw, 4rem);
+}
+.form-title {
+  margin: 0 0 1.65rem;
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+}
+.inner-intro, .about-copy > p:not(.inner-eyebrow), .contact-copy .about-lead {
+  margin: 0 0 1.15rem;
+  color: #566159;
+  line-height: 1.8;
+}
+.about-copy .about-lead, .contact-copy .about-lead {
+  color: #334f41;
+  font-size: 1.16rem;
+  line-height: 1.65;
+}
+.inner-card {
+  background: #fff;
+  border: 1px solid #dce3da;
+  border-radius: 16px;
+  padding: clamp(1.4rem, 3vw, 2.8rem);
+}
+.account-layout, .about-layout, .contact-layout {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1.12fr;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+.account-layout {
+  width: min(90%, 1000px);
+  align-items: stretch;
+  gap: 2rem;
+}
+.account-photo, .about-photo {
+  overflow: hidden;
+  border-radius: 16px;
+  position: relative;
+  margin: 0;
+}
+.account-photo {
+  min-height: 450px;
+}
+.account-photo img, .about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.account-photo img {
+  position: absolute;
+  inset: 0;
+}
+.account-photo span {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  padding: .35rem .8rem;
+  border-radius: 20px;
+  background: rgb(20 42 30 / 80%);
+  color: white;
+  font-size: .86rem;
+}
+.account-card .inner-title {
+  font-size: clamp(2.15rem, 3.5vw, 3rem);
+  margin-bottom: .5rem;
+}
+.account-tabs {
+  display: flex;
+  border-bottom: 1px solid #dce3da;
+  gap: 1.4rem;
+  margin: 1.5rem 0;
+}
+.account-tabs a {
+  padding: .3rem 0 .65rem;
+  color: #55645c;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.account-tabs a[aria-current] {
+  border-bottom-color: #164d3e;
+  color: #164d3e;
+  font-weight: 650;
+}
+.moc-form {
+  display: grid;
+  gap: 1.15rem;
+}
+.moc-form label {
+  display: block;
+  margin-bottom: .45rem;
+  font-size: .94rem;
+  font-weight: 600;
+}
+.moc-form .form-control, .moc-form .form-select {
+  padding: .7rem .85rem;
+  border: 1px solid #c9d4ca;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #243a2d;
+}
+.moc-form textarea {
+  min-height: 120px;
+}
+.moc-form .form-select {
+  padding-right: 2.25rem;
+}
+.moc-form .form-control:focus, .moc-form .form-select:focus {
+  border-color: #45725a;
+  box-shadow: 0 0 0 .2rem rgb(61 103 76 / 15%);
+}
+.moc-form small, .inner-note {
+  display: block;
+  color: #606d62;
+  font-size: .85rem;
+  line-height: 1.6;
+}
+.moc-form small {
+  margin-top: .4rem;
+}
+.inner-note {
+  margin: 0;
+}
+.account-card > .inner-note {
+  margin-top: 1.5rem;
+}
+.inner-button {
+  background: #164d3e;
+  color: white;
+  border: 1px solid #164d3e;
+  border-radius: 8px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: .75rem 1.35rem;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+.inner-button:hover, .inner-button:focus-visible {
+  color: #fff;
+  background: #103d30;
+}
+.inner-button:disabled {
+  opacity: .65;
+}
+.inner-text-button {
+  padding: .4rem 0;
+  background: transparent;
+  color: #164d3e;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.moc-form > .inner-text-button {
+  text-align: center;
+}
+.form-message {
+  border-radius: 8px;
+  background: #eef6ec;
+  color: #214c32;
+  margin: 0 0 1rem;
+  padding: .8rem 1rem;
+  font-size: .94rem;
+}
+.form-message.is-error {
+  background: #fff1ec;
+  color: #953525;
+}
+.moc-form .form-message {
+  margin: 0;
+}
+.inner-page [hidden] {
+  display: none !important;
+}
+.profile-facts {
+  margin: 1.8rem 0;
+}
+.profile-facts div {
+  border-bottom: 1px solid #dce3da;
+  padding: .65rem 0;
+}
+.profile-facts dt {
+  font-size: .9rem;
+  color: #68776e;
+  margin-bottom: .25rem;
+}
+.profile-facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.profile-actions, .form-pair {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+.about-photo {
+  height: clamp(360px, 42vw, 540px);
+}
+.about-copy .inner-button {
+  margin-top: .7rem;
+}
+.contact-layout {
+  align-items: start;
+  grid-template-columns: .9fr 1.1fr;
+}
+.contact-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: .8rem;
+}
+.form-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+@media (max-width: 800px) {
+  .account-layout, .about-layout, .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+  .account-layout {
+    max-width: 560px;
+  }
+  .account-photo, .contact-photo {
+    display: none;
+  }
+  .about-photo {
+    height: clamp(220px, 50vw, 380px);
+  }
+}
+@media (max-width: 520px) {
+  .form-pair {
+    grid-template-columns: 1fr;
+  }
+}
